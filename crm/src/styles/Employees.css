@@ -1,0 +1,579 @@
+
+/* PAGE */
+.employees-page {
+  padding: 35px;
+  min-height: 100vh;
+  background: #f5f5fc !important;
+  color: #202b50;
+}
+
+/* HEADER BANNER - SAME AS LEADS */
+.employees-header {
+  min-height: 215px;
+  padding: 40px 45px;
+  margin-bottom: 35px;
+  border-radius: 27px;
+  background: linear-gradient(110deg, #202c70 0%, #3736b6 55%, #6262ed 100%) !important;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 15px 35px rgba(55, 54, 182, 0.15);
+}
+
+.employees-subtitle {
+  display: block;
+  color: #d6d9ff !important;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 17px;
+}
+
+.employees-header h2 {
+  color: #ffffff !important;
+  font-size: 35px;
+  font-weight: 750;
+  margin: 0 0 12px;
+}
+
+.employees-header p {
+  color: #e0e2ff !important;
+  font-size: 16px;
+  margin: 0;
+}
+
+.employees-header-icon {
+  width: 105px;
+  height: 105px;
+  border-radius: 25px;
+  background: rgba(255,255,255,0.15) !important;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #ffffff !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 45px;
+}
+
+/* SUMMARY CARDS */
+.employee-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.employee-stat-card {
+  min-height: 175px;
+  background: #ffffff !important;
+  border: 1px solid #f0f0f5;
+  border-radius: 23px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 25px rgba(32, 43, 80, 0.04);
+  transition: 0.3s;
+}
+
+.employee-stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(32, 43, 80, 0.09);
+}
+
+.employee-stat-card p {
+  color: #737b8c !important;
+  font-size: 15px;
+  font-weight: 650;
+  margin-bottom: 17px;
+}
+
+.employee-stat-card h3 {
+  color: #202c5b !important;
+  font-size: 39px;
+  font-weight: 750;
+  margin: 0 0 12px;
+}
+
+.employee-stat-card span {
+  color: #a0a5b0 !important;
+  font-size: 13px;
+}
+
+.employee-stat-icon {
+  width: 66px;
+  height: 66px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+.total-stat .employee-stat-icon {
+  background: #edf2ff !important;
+  color: #3473e9 !important;
+}
+
+.active-stat .employee-stat-icon {
+  background: #e2f9ec !important;
+  color: #18a66b !important;
+}
+
+.inactive-stat .employee-stat-icon {
+  background: #fff0f0 !important;
+  color: #e34f58 !important;
+}
+
+/* COMMON WHITE CARDS */
+.employee-card {
+  background: #ffffff !important;
+  border: 1px solid #eeeeF5;
+  border-radius: 22px;
+  padding: 30px;
+  margin-bottom: 28px;
+  box-shadow: 0 8px 25px rgba(32, 43, 80, 0.04);
+}
+
+.employee-card-heading,
+.employee-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.employee-card-heading h4,
+.employee-list-heading h4 {
+  color: #202c5b !important;
+  font-size: 20px;
+  font-weight: 750;
+  margin: 0 0 8px;
+}
+
+.employee-card-heading h4 i {
+  color: #4b50d7 !important;
+  margin-right: 8px;
+}
+
+.employee-card-heading p,
+.employee-list-heading p {
+  color: #9299a8 !important;
+  font-size: 13px;
+  margin: 0;
+}
+
+.employee-form-tag {
+  background: #eeefff !important;
+  color: #5148d8 !important;
+  padding: 9px 15px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+/* FORM */
+.employee-form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.employee-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.employee-field label {
+  color: #424e6a !important;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.employee-field input,
+.employee-field select {
+  width: 100%;
+  height: 47px;
+  padding: 0 14px;
+  border: 1px solid #e5e7ef !important;
+  border-radius: 9px;
+  background: #ffffff !important;
+  color: #354156 !important;
+  font-size: 13px;
+  outline: none;
+}
+
+.employee-field input:focus,
+.employee-field select:focus {
+  border-color: #5b5be7 !important;
+  box-shadow: 0 0 0 3px rgba(91, 91, 231, 0.10);
+}
+
+.employee-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.employee-primary-btn {
+  background: linear-gradient(110deg, #4436c5, #6259ec) !important;
+  color: #ffffff !important;
+  border: none;
+  border-radius: 9px;
+  padding: 13px 22px;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.employee-primary-btn:hover {
+  background: #3327a9 !important;
+}
+
+.employee-cancel-btn {
+  background: #eef0f6 !important;
+  color: #536078 !important;
+  border: none;
+  border-radius: 9px;
+  padding: 13px 22px;
+  cursor: pointer;
+}
+
+/* EMPLOYEE LIST */
+.employee-count {
+  background: #eeefff !important;
+  color: #5148d8 !important;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 9px 15px;
+  border-radius: 20px;
+}
+
+/* SEARCH AND FILTER */
+.employee-toolbar {
+  display: flex;
+  gap: 13px;
+  margin-bottom: 23px;
+}
+
+.employee-search {
+  flex: 1;
+  position: relative;
+}
+
+.employee-search i {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #8c95a8 !important;
+}
+
+.employee-search input {
+  width: 100%;
+  height: 46px;
+  padding: 0 15px 0 42px;
+  border: 1px solid #e5e7ef !important;
+  border-radius: 9px;
+  background: #ffffff !important;
+  color: #354156 !important;
+  outline: none;
+  font-size: 13px;
+}
+
+.employee-search input:focus {
+  border-color: #5b5be7 !important;
+}
+
+.employee-filter {
+  width: 200px;
+  height: 46px;
+  padding: 0 13px;
+  border: 1px solid #e5e7ef !important;
+  border-radius: 9px;
+  background: #ffffff !important;
+  color: #536078 !important;
+  font-size: 13px;
+}
+
+.employee-reset-btn {
+  height: 46px;
+  padding: 0 18px;
+  background: #ffffff !important;
+  color: #5148d8 !important;
+  border: 1px solid #dcdcff !important;
+  border-radius: 9px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* TABLE */
+.employee-table {
+  width: 100%;
+  min-width: 800px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.employee-table thead {
+  background: #f6f7fc !important;
+}
+
+.employee-table th {
+  background: #f6f7fc !important;
+  color: #777f94 !important;
+  padding: 17px 14px;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 0.6px;
+  text-align: left;
+  border-bottom: 1px solid #eceef5;
+}
+
+.employee-table td {
+  background: #ffffff !important;
+  color: #566078 !important;
+  padding: 17px 14px;
+  font-size: 13px;
+  border-bottom: 1px solid #f0f1f6;
+}
+
+.employee-table tbody tr:hover td {
+  background: #fafaff !important;
+}
+
+.employee-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.employee-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #e9eaff !important;
+  color: #5148d8 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 750;
+  flex-shrink: 0;
+}
+
+.employee-profile strong {
+  display: block;
+  color: #27345c !important;
+  font-size: 13px;
+}
+
+.employee-profile small,
+.employee-contact small {
+  display: block;
+  color: #9ba2b1 !important;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.employee-contact span {
+  color: #536078 !important;
+  font-size: 12px;
+}
+
+.department-badge {
+  background: #eeefff !important;
+  color: #5148d8 !important;
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.employee-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.employee-status > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.status-active {
+  background: #e5f9ed !important;
+  color: #15965c !important;
+}
+
+.status-active > span {
+  background: #15965c;
+}
+
+.status-inactive {
+  background: #fff0f0 !important;
+  color: #dc4f58 !important;
+}
+
+.status-inactive > span {
+  background: #dc4f58;
+}
+
+/* ACTION BUTTONS */
+.employee-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.employee-edit-btn,
+.employee-delete-btn {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.employee-edit-btn {
+  background: #eeefff !important;
+  color: #5148d8 !important;
+}
+
+.employee-delete-btn {
+  background: #fff0f0 !important;
+  color: #dc4f58 !important;
+}
+
+/* EMPTY STATE */
+.employee-empty {
+  padding: 45px 15px;
+  text-align: center;
+}
+
+.employee-empty i {
+  font-size: 38px;
+  color: #aab1c2;
+}
+
+.employee-empty h5 {
+  color: #354156;
+  margin: 12px 0 6px;
+}
+
+.employee-empty p {
+  color: #9299a8;
+  font-size: 13px;
+}
+
+/* PAGINATION */
+.employee-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding-top: 23px;
+}
+
+.employee-pagination p {
+  color: #9299a8 !important;
+  font-size: 12px;
+  margin: 0;
+}
+
+.employee-page-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.employee-page-buttons span {
+  color: #536078 !important;
+  font-size: 12px;
+}
+
+.employee-page-buttons button {
+  background: #ffffff !important;
+  border: 1px solid #e2e4ed !important;
+  color: #5148d8 !important;
+  border-radius: 8px;
+  padding: 9px 14px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.employee-page-buttons button:hover:not(:disabled) {
+  background: #5148d8 !important;
+  color: #ffffff !important;
+}
+
+.employee-page-buttons button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .employee-form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .employee-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .employees-page {
+    padding: 16px;
+  }
+
+  .employees-header {
+    padding: 27px 22px;
+    min-height: 175px;
+  }
+
+  .employees-header h2 {
+    font-size: 25px;
+  }
+
+  .employees-header p {
+    font-size: 13px;
+  }
+
+  .employees-header-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 27px;
+  }
+
+  .employee-stats,
+  .employee-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .employee-card {
+    padding: 19px;
+  }
+
+  .employee-toolbar {
+    flex-direction: column;
+  }
+
+  .employee-filter {
+    width: 100%;
+  }
+
+  .employee-pagination {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
