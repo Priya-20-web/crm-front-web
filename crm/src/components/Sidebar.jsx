@@ -1,6 +1,6 @@
 
 import { NavLink } from "react-router-dom";
-import "../styles/sidebar.css";
+import "../styles/Sidebar.css";
 
 function Sidebar({ isOpen }) {
   const navItems = [
